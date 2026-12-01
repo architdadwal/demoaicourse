@@ -1,0 +1,70 @@
+.feature-image img {
+  object-position: 78% center;
+}
+
+.hero {
+  background-size: 100% 100%, 112% auto;
+}
+
+.moments-grid {
+  height: auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.moments-grid img,
+.moments-grid img:nth-child(2),
+.moments-grid img:nth-child(3) {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  margin: 0;
+  object-fit: cover;
+}
+
+.moments-grid img:nth-child(3) {
+  grid-column: auto;
+}
+
+@media (max-width: 680px) {
+  .hero {
+    height: auto;
+    min-height: min(690px, calc(100svh - 72px));
+    padding: 56px 7% 116px;
+    background-size: 100% 100%, auto 112%;
+    background-position: 72% center;
+  }
+
+  .hero-copy {
+    max-width: 100%;
+    padding-top: 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.2rem, 14vw, 4.8rem);
+  }
+
+  .hero-actions {
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 14px 22px;
+  }
+
+  .hero-note {
+    right: 7%;
+    bottom: 42px;
+    left: 7%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .feature-image {
+    min-height: 320px;
+  }
+
+  .moments-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
